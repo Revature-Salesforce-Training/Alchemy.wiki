@@ -1,16 +1,16 @@
 # 1/20/2022
-Matthew(Team Lead)
+### Matthew(Team Lead)
 - Studyed HTML, CSS, JS
 - Made a training site
-Mo
+### Mo
 - HR/RevaturePro signups
 - HTML/CSS/JS studying
-Patrick
+### Patrick
 - Studied JS
 - Troubleshooting Live View in VSCode
-Eli
+### Eli
 - Studied HTML/JS/CSS
 - Worked on training website
-Mike
+### Mike
 - Studied lecture topics
 - Note taking on JS learning objectives
