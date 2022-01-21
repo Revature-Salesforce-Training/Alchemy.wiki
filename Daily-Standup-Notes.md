@@ -21,7 +21,7 @@ A: Announcements
 - Studied lecture topics
 - Note taking on JS learning objectives
 
-#1/21/2022
+# 1/21/2022
 ### Matthew(Team Lead)
 - Y: Calculator in JS, LWC Coding Challenge 1,2
 - T: LWC Coding Challenge 3
