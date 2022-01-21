@@ -23,28 +23,29 @@ A: Announcements
 
 #1/21/2022
 ### Matthew(Team Lead)
-Y: Calculator in JS, LWC Coding Challenge 1,2
-T: LWC Coding Challenge 3
-B: None
-A: Study session 10am EST Saturday
+- Y: Calculator in JS, LWC Coding Challenge 1,2
+- T: LWC Coding Challenge 3
+- B: None
+- A: Study session 10am EST Saturday
 ### Mo
-Y: Frontend website, HTML
-T: Study concepts for LWC, LWC Coding Challenge
-B: None
-A: None
+- Y: Frontend website, HTML
+- T: Study concepts for LWC, LWC Coding Challenge
+- B: None
+- A: None
 ### Patrick
-Y: HTML/CSS/JS Website
-T: LWC Coding Challenge
-B: None
+- Y: HTML/CSS/JS Website
+- T: LWC Coding Challenge
+- B: None
+- A: None
 ### Eli
-Y: Vocab study, Node.js troubleshooting
-T: LWC Coding Challenge
-B: None
-A: None
+- Y: Vocab study, Node.js troubleshooting
+- T: LWC Coding Challenge
+- B: None
+- A: None
 ### Mike
-Y: Finished HTML/CSS/JS, started LWC Coding Challenge
-T: LWC Coding
-B: None
-A: None
+- Y: Finished HTML/CSS/JS, started LWC Coding Challenge
+- T: LWC Coding Challenge
+- B: None
+- A: None
 
 
