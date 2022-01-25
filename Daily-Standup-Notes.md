@@ -48,4 +48,29 @@ A: Announcements
 - B: None
 - A: None
 
-
+1/25/2022
+### Matthew(Team Lead)
+- Y: Tests, studying for QC
+- T: QC, P0 Part 1
+- B: None
+- A: None
+### Mo
+- Y: Testing, studying for QC
+- T: QC, P0 Part 1
+- B: None
+- A: None
+### Patrick
+- Y: Testing, studying for QC
+- T: QC, P0 Part 1
+- B: None
+- A: None
+### Eli
+- Y: Testing, studying for QC
+- T: QC, P0 Part 1
+- B: None
+- A: None
+### Mike
+- Y: Testing, studying 
+- T: QC, P0 Part 1
+- B: None
+- A: None
