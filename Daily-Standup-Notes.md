@@ -102,3 +102,35 @@ A: Announcements
 - T: QC, P0 Part 1
 - B: None
 - A: None
+
+# 1/26/2022
+### Matthew(Team Lead)
+- Y: QC, P0 Part 1
+- T: P0 Part 2, layouts
+- B: None
+- A: None
+### Mo
+- Y: QC, P0 Part 1, ERD
+- T: P0 Part 1, ERD
+- B: None
+- A: None
+### Patrick
+- Y: QC, P0 Part 1
+- T: P0 Part 1, ERD
+- B: None
+- A: None
+### Eli
+- Y: QC, P0 Part 1
+- T: P0 Part 1, ERD
+- B: None
+- A: None
+### Mike
+- Y: QC, P0 Part 1
+- T: P0 Part 1, ERD
+- B: None
+- A: None
+### Current Velocity
+- Completed Story Points: 23
+- In Progress Story Points: 12
+- All team members have selected "company" for P0.
+
