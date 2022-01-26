@@ -104,6 +104,11 @@ A: Announcements
 - A: None
 
 # 1/26/2022
+### Team
+Y: QC, Content
+T: Content, P0 Part 1 polishing, P0 Part 2
+B: 
+A: Study session Friday 3pm EST, 10am CST Saturday
 ### Matthew(Team Lead)
 - Y: QC, P0 Part 1
 - T: P0 Part 2, layouts
