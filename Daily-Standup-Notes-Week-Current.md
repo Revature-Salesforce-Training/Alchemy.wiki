@@ -98,7 +98,7 @@
 # 1/27/2022
 ### Team General
 - Y: Standup, Content P0
-- T: Showcase, Content, P0, Standup
+- T: Standup, Showcase, Content, P0
 - B: 
 - A: Study session Friday 3pm EST, 10am CST Saturday
 ### Matthew(Team Lead)
@@ -123,7 +123,7 @@
 - A: None
 ### Mike
 - Y: P0 Part 1, ERD
-- T: 
+- T: Creating repository, P0 functionality
 - B: None
 - A: None
 ### Current Velocity
