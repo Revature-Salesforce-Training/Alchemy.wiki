@@ -108,17 +108,17 @@
 - A: None
 ### Mo
 - Y: P0 Part 1, ERD
-- T: 
+- T: P0 Layout, Studying for QC
 - B: None
 - A: None
 ### Patrick
 - Y: P0 Part 1, ERD
-- T: 
+- T: Adding functionality to P0
 - B: None
 - A: None
 ### Eli
 - Y: P0 Part 1, ERD
-- T: 
+- T: ERD, P0 functionality
 - B: None
 - A: None
 ### Mike
