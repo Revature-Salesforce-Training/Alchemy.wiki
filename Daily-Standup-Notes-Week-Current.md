@@ -123,7 +123,7 @@
 - A: None
 ### Mike
 - Y: P0 Part 1, ERD
-- T: Creating repository, P0 functionality
+- T: Creating repository, P0 functionality, group note taking
 - B: None
 - A: None
 ### Current Velocity
