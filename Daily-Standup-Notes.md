@@ -139,3 +139,37 @@ A: Announcements
 - In Progress Story Points: 12
 - All team members have selected "company" for P0.
 
+# 1/27/2022
+### Team General
+- Y: Standup, Content P0
+- T: Showcase, Content, P0, Standup
+- B: 
+- A: Study session Friday 3pm EST, 10am CST Saturday
+### Matthew(Team Lead)
+- Y: P0 Part 2, layouts, ERD
+- T: ERD, P0 app state wiring
+- B: None
+- A: None
+### Mo
+- Y: P0 Part 1, ERD
+- T: 
+- B: None
+- A: None
+### Patrick
+- Y: P0 Part 1, ERD
+- T: 
+- B: None
+- A: None
+### Eli
+- Y: P0 Part 1, ERD
+- T: 
+- B: None
+- A: None
+### Mike
+- Y: P0 Part 1, ERD
+- T: 
+- B: None
+- A: None
+### Current Velocity
+- Completed Story Points: 23
+- In Progress Story Points: 12
