@@ -134,31 +134,31 @@
 ### Team General
 - Y: Standup, Showcase, Content, P0
 - T: Turn in draft ERD, Content, P0
-- B: 
-- A: Study session Friday 3pm EST, 10am CST Saturday
+- B: Junction objects
+- A: Study session Friday(QC) 3pm EST, 10am CST Saturday(P0), Team Leader for Week 3-4: Mo
 ### Matthew(Team Lead)
 - Y: ERD, P0 app state wiring
-- T: ERD, P0 app state
+- T: ERD, P0 app state, Trailheads
 - B: None
 - A: None
 ### Mo
 - Y: ERD
-- T: 
+- T: Adding functionality to LWC-OSS frontend P0
 - B: None
 - A: None
 ### Patrick
 - Y: Adding functionality to P0
-- T: 
+- T: P0 Part 1
 - B: None
 - A: None
 ### Eli
 - Y: ERD, P0 functionality
-- T: 
+- T: Implement ERD P0 Part 2
 - B: None
 - A: None
 ### Mike
 - Y: Creating repository, P0 functionality, group note taking
-- T: 
+- T: Implement ERD, QC note taking, Trailheads
 - B: None
 - A: None
 ### Current Velocity
