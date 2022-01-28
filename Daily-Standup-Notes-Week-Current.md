@@ -129,3 +129,38 @@
 ### Current Velocity
 - Completed Story Points: 23
 - In Progress Story Points: 12
+
+# 1/28/2022
+### Team General
+- Y: Standup, Showcase, Content, P0
+- T: Turn in draft ERD, Content, P0
+- B: 
+- A: Study session Friday 3pm EST, 10am CST Saturday
+### Matthew(Team Lead)
+- Y: ERD, P0 app state wiring
+- T: ERD, P0 app state
+- B: None
+- A: None
+### Mo
+- Y: ERD
+- T: 
+- B: None
+- A: None
+### Patrick
+- Y: Adding functionality to P0
+- T: 
+- B: None
+- A: None
+### Eli
+- Y: ERD, P0 functionality
+- T: 
+- B: None
+- A: None
+### Mike
+- Y: Creating repository, P0 functionality, group note taking
+- T: 
+- B: None
+- A: None
+### Current Velocity
+- Completed Story Points: 23
+- In Progress Story Points: 12
