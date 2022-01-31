@@ -4,7 +4,7 @@
 - B: Blockers
 - A: Announcements
 
-# 1/31/2022
+# MM/DD/YYYY
 ### Mushfiq(Team Lead)
 - Y: 
 - T: 
