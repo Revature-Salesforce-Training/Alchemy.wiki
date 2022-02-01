@@ -43,7 +43,7 @@
 - A: None
 ### Matthew
 - Y: Studied for QC
-- T: Working on P0-Part-2 (Setup Security and Connect Salesforce data to Website.
+- T: Working on P0-Part-2 (Setup Security and Connect Salesforce data to Website)
 - B: None
 - A: None
 ### Michael
