@@ -65,30 +65,30 @@
 - Completed Story Points: 44
 - In Progress Story Points: 10
 
-# 2/1/2022
+# 2/2/2022
 ### Mushfiq(Team Lead)
 - Y: Refactoring P0-Part-1 & Starting Part-2
 - T: Review Process Automation and P0-part-2.
 - B: None
 - A: None
 ### Matthew
-- Y: Working on P0-Part-2 (Setup Security and Connect Salesforce data to Website)
-- T: 
+- Y: Working on P0-Part-2 (Setup Security and Connect Salesforce data to Website) & did automation challenges.
+- T: Working on P0-Part-2 and automation challenges.
 - B: None
 - A: None
 ### Michael
-- Y: Work on P0-part-2
-- T: 
+- Y: Work on P0-part-2 and go over process automation.
+- T: Work on P0-part-2 and go over process automation and today's content.
 - B: None
 - A: None
 ### Eli
-- Y: Work on Project P0-part-2
-- T: 
+- Y: Work on Project P0-part-2. Finished P0-Part-1.
+- T: Work on Project P0-part-2
 - B: None
 - A: None
 ### Patrick
-- Y: implement ERD on P0 project-Part-2
-- T: 
+- Y: implement ERD on schema builder on P0 project-Part-2
+- T: Adding CSS files to P0-Part-1.
 - B: None
 - A: None
 ### Current Velocity
