@@ -64,3 +64,33 @@
 ### Current Velocity
 - Completed Story Points: 44
 - In Progress Story Points: 10
+
+# 2/1/2022
+### Mushfiq(Team Lead)
+- Y: Refactoring P0-Part-1 & Starting Part-2
+- T: Review Process Automation and P0-part-2.
+- B: None
+- A: None
+### Matthew
+- Y: Working on P0-Part-2 (Setup Security and Connect Salesforce data to Website)
+- T: 
+- B: None
+- A: None
+### Michael
+- Y: Work on P0-part-2
+- T: 
+- B: None
+- A: None
+### Eli
+- Y: Work on Project P0-part-2
+- T: 
+- B: None
+- A: None
+### Patrick
+- Y: implement ERD on P0 project-Part-2
+- T: 
+- B: None
+- A: None
+### Current Velocity
+- Completed Story Points: 48
+- In Progress Story Points: 12
