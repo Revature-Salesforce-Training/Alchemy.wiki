@@ -94,3 +94,33 @@
 ### Current Velocity
 - Completed Story Points: 48
 - In Progress Story Points: 12
+
+# 2/3/2022
+### Mushfiq(Team Lead)
+- Y: Review Process Automation and P0-part-2.
+- T: Keep working on the P0 project.
+- B: None
+- A: None
+### Matthew
+- Y: Working on P0-Part-2 and automation challenges.
+- T: Keep working on project P0.
+- B: None
+- A: None
+### Michael
+- Y: Work on P0-part-2 and go over process automation and today's content.
+- T: Starting P0-2 in salesforce org.
+- B: None
+- A: None
+### Eli
+- Y: Work on Project P0-part-2
+- T: Work on Project P0-part-2
+- B: None
+- A: None
+### Patrick
+- Y: Adding CSS files to P0-Part-1.
+- T: Working on Part-2 of P0.
+- B: None
+- A: None
+### Current Velocity
+- Completed Story Points: 48
+- In Progress Story Points: 12
