@@ -1,1 +1,156 @@
-TBC
+# Note Format:
+- Y: Yesterday
+- T: Today
+- B: Blockers
+- A: Announcements
+
+# 2/7/2022
+### Mushfiq(Team Lead)
+- Y: 
+- T: 
+- B: None
+- A: None
+### Matthew
+- Y: 
+- T: 
+- B: None
+- A: None
+### Michael
+- Y: 
+- T: 
+- B: None
+- A: None
+### Eli
+- Y: 
+- T: 
+- B: None
+- A: None
+### Patrick
+- Y: 
+- T: 
+- B: None
+- A: None
+### Current Velocity
+- Completed Story Points: 
+- In Progress Story Points: 
+
+
+# 2/8/2022
+### Mushfiq(Team Lead)
+- Y: 
+- T: 
+- B: None
+- A: None
+### Matthew
+- Y: 
+- T: 
+- B: None
+- A: None
+### Michael
+- Y: 
+- T: 
+- B: None
+- A: None
+### Eli
+- Y: 
+- T: 
+- B: None
+- A: None
+### Patrick
+- Y: 
+- T: 
+- B: None
+- A: None
+### Current Velocity
+- Completed Story Points: 
+- In Progress Story Points: 
+
+# 2/9/2022
+### Mushfiq(Team Lead)
+- Y: 
+- T: 
+- B: None
+- A: None
+### Matthew
+- Y: 
+- T: 
+- B: None
+- A: None
+### Michael
+- Y: 
+- T: 
+- B: None
+- A: None
+### Eli
+- Y: 
+- T: 
+- B: None
+- A: None
+### Patrick
+- Y: 
+- T: 
+- B: None
+- A: None
+### Current Velocity
+- Completed Story Points: 
+- In Progress Story Points: 
+
+# 2/10/2022
+### Mushfiq(Team Lead)
+- Y: 
+- T: 
+- B: None
+- A: None
+### Matthew
+- Y: 
+- T: 
+- B: None
+- A: None
+### Michael
+- Y: 
+- T: 
+- B: None
+- A: None
+### Eli
+- Y: 
+- T: 
+- B: None
+- A: None
+### Patrick
+- Y: 
+- T: 
+- B: None
+- A: None
+### Current Velocity
+- Completed Story Points: 
+- In Progress Story Points: 
+
+# 2/11/2022
+### Mushfiq(Team Lead)
+- Y: 
+- T: 
+- B: None
+- A: None
+### Matthew
+- Y: 
+- T: 
+- B: None
+- A: None
+### Michael
+- Y: 
+- T: 
+- B: None
+- A: None
+### Eli
+- Y: 
+- T: 
+- B: None
+- A: None
+### Patrick
+- Y: 
+- T: 
+- B: None
+- A: None
+### Current Velocity
+- Completed Story Points: 
+- In Progress Story Points: 
