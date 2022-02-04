@@ -124,3 +124,33 @@
 ### Current Velocity
 - Completed Story Points: 48
 - In Progress Story Points: 12
+
+# 2/4/2022
+### Mushfiq(Team Lead)
+- Y: Keep working on the P0-Part-2 project.
+- T: Start working on the P0-Part-3 project.
+- B: None
+- A: None
+### Matthew
+- Y: Keep working on project P0.
+- T: Refactoring projects and trailheads.
+- B: None
+- A: None
+### Michael
+- Y: Starting P0-2 in salesforce org.
+- T: Project 0 and study terminologies
+- B: None
+- A: None
+### Eli
+- Y: Work on Project P0-part-2
+- T: Studying for QC and P0-2.
+- B: None
+- A: None
+### Patrick
+- Y: Working on Part-2 of P0.
+- T: Refactor P-1 and finish P0-2.
+- B: None
+- A: None
+### Current Velocity
+- Completed Story Points: 48
+- In Progress Story Points: 12
