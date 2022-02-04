@@ -132,10 +132,10 @@
 - B: None
 - A: None
 ### Matthew
-- Y: Keep working on project P0.
-- T: Refactoring projects and trailheads.
-- B: None
-- A: None
+Y: Content, P0 Part 2-3
+T: Content, QC Study, Trailheads, P0 Part 3 and Presentation Prep
+B: None
+A: None
 ### Michael
 - Y: Starting P0-2 in salesforce org.
 - T: Project 0 and study terminologies
