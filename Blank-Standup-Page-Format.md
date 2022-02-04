@@ -5,7 +5,7 @@
 - A: Announcements
 
 # MM/DD/YYYY
-### Mushfiq(Team Lead)
+### Mushfiq
 - Y: 
 - T: 
 - B: 
