@@ -12,22 +12,22 @@
 - A: None
 ### Matthew
 - Y: Study for Exam and P0-part-2
-- T: 
+- T: Study for QC, P0 Part 3 and Slides for presentation
 - B: None
 - A: None
 ### Michael
 - Y: Study for Exam and P0-part-2
-- T: 
+- T: Study for QC and Part-3 of P0.
 - B: None
 - A: None
 ### Eli
-- Y: Study for Exam and P0-part-2
-- T: 
+- Y: Study for Exam and finished P0-part-2
+- T: Study for QC
 - B: None
 - A: None
 ### Patrick
-- Y: Study for Exam and P0-part-2
-- T: 
+- Y: Study for Exam and almost finished P0-part-2
+- T: Study for QC and make some presentation slides
 - B: None
 - A: None
 ### Current Velocity
