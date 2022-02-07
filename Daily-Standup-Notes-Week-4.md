@@ -6,33 +6,33 @@
 
 # 2/7/2022
 ### Mushfiq(Team Lead)
-- Y: 
-- T: 
+- Y: Study for Exam and P0-part-2
+- T: Study for QC and P0-part-3
 - B: None
 - A: None
 ### Matthew
-- Y: 
+- Y: Study for Exam and P0-part-2
 - T: 
 - B: None
 - A: None
 ### Michael
-- Y: 
+- Y: Study for Exam and P0-part-2
 - T: 
 - B: None
 - A: None
 ### Eli
-- Y: 
+- Y: Study for Exam and P0-part-2
 - T: 
 - B: None
 - A: None
 ### Patrick
-- Y: 
+- Y: Study for Exam and P0-part-2
 - T: 
 - B: None
 - A: None
 ### Current Velocity
-- Completed Story Points: 
-- In Progress Story Points: 
+- Completed Story Points: 54
+- In Progress Story Points: 12
 
 
 # 2/8/2022
