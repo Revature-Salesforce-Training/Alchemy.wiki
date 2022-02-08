@@ -37,33 +37,33 @@
 
 # 2/8/2022
 ### Mushfiq(Team Lead)
-- Y: 
-- T: 
+- Y: Study for QC
+- T: Finish P0
 - B: None
 - A: None
 ### Matthew
-- Y: 
-- T: 
+- Y: Study for QC
+- T: Finish P0
 - B: None
 - A: None
 ### Michael
-- Y: 
-- T: 
+- Y: Study for QC
+- T: Finish Part 3
 - B: None
 - A: None
 ### Eli
-- Y: 
-- T: 
+- Y: Study for QC
+- T: Finish Presentation
 - B: None
 - A: None
 ### Patrick
-- Y: 
-- T: 
+- Y: Study for QC
+- T: Finish P0
 - B: None
 - A: None
 ### Current Velocity
-- Completed Story Points: 
-- In Progress Story Points: 
+- Completed Story Points: 56
+- In Progress Story Points: 12
 
 # 2/9/2022
 ### Mushfiq(Team Lead)
