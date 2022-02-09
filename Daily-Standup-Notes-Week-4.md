@@ -67,33 +67,33 @@
 
 # 2/9/2022
 ### Mushfiq(Team Lead)
-- Y: 
-- T: 
+- Y: Finished P3
+- T: Study for ADM
 - B: None
 - A: None
 ### Matthew
-- Y: 
-- T: 
+- Y: Finished Presentation
+- T: Give Presentation
 - B: None
 - A: None
 ### Michael
-- Y: 
-- T: 
+- Y: Finished Project
+- T: Give Presentation, study for APEX
 - B: None
 - A: None
 ### Eli
-- Y: 
-- T: 
+- Y: Finished Project
+- T: Give Presentation
 - B: None
 - A: None
 ### Patrick
-- Y: 
-- T: 
+- Y: Finished Project
+- T: Give Presentation
 - B: None
 - A: None
 ### Current Velocity
-- Completed Story Points: 
-- In Progress Story Points: 
+- Completed Story Points: 56
+- In Progress Story Points: 14
 
 # 2/10/2022
 ### Mushfiq(Team Lead)
