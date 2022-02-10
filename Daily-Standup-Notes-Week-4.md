@@ -97,8 +97,8 @@
 
 # 2/10/2022
 ### Mushfiq(Team Lead)
-- Y: Presentation and Notes
-- T: Focus on Notes
+- Y: Presentation
+- T: Focus on Notes and ADM
 - B: None
 - A: None
 ### Matthew
@@ -107,7 +107,7 @@
 - B: None
 - A: None
 ### Michael
-- Y: Presentations ans Apex Challenges
+- Y: Presentations and Apex Challenges
 - T: ADM study
 - B: None
 - A: None
@@ -122,8 +122,8 @@
 - B: None
 - A: None
 ### Current Velocity
-- Completed Story Points: 
-- In Progress Story Points: 
+- Completed Story Points: 58
+- In Progress Story Points: 12
 
 # 2/11/2022
 ### Mushfiq(Team Lead)
