@@ -97,28 +97,28 @@
 
 # 2/10/2022
 ### Mushfiq(Team Lead)
-- Y: 
-- T: 
+- Y: Presentation and Notes
+- T: Focus on Notes
 - B: None
 - A: None
 ### Matthew
-- Y: 
-- T: 
+- Y: Presentations and Apex Challenges
+- T: Study for ADM
 - B: None
 - A: None
 ### Michael
-- Y: 
-- T: 
+- Y: Presentations ans Apex Challenges
+- T: ADM study
 - B: None
 - A: None
 ### Eli
-- Y: 
-- T: 
+- Y: Presentation
+- T: Apex Challenges
 - B: None
 - A: None
 ### Patrick
-- Y: 
-- T: 
+- Y: Trailhead
+- T: ADM study and Apex Challenges
 - B: None
 - A: None
 ### Current Velocity
