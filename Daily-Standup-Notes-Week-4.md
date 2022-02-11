@@ -127,30 +127,30 @@
 
 # 2/11/2022
 ### Mushfiq(Team Lead)
-- Y: 
-- T: 
+- Y: Apex Programming challenges
+- T: Practice Exam
 - B: None
 - A: None
 ### Matthew
-- Y: 
-- T: 
+- Y: Practice Exam and challenges
+- T: Practice Exam and challenges
 - B: None
 - A: None
 ### Michael
-- Y: 
-- T: 
+- Y: Practice Exam and challenges
+- T: Practice Exam and challenges
 - B: None
 - A: None
 ### Eli
-- Y: 
-- T: 
+- Y: Practice Exam and challenges
+- T: Practice Exam and study for ADM
 - B: None
 - A: None
 ### Patrick
-- Y: 
-- T: 
+- Y: Practice Exam and challenges
+- T: Practice Exam and challenges
 - B: None
 - A: None
 ### Current Velocity
-- Completed Story Points: 
-- In Progress Story Points: 
+- Completed Story Points: 58
+- In Progress Story Points: 14 
