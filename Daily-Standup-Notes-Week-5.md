@@ -1,4 +1,4 @@
-###Note Format:### 
+###**Note Format**:### 
 Y: Yesterday
 T: Today
 B: Blockers
