@@ -1,23 +1,23 @@
 # Individual Thoughts:
 
-Matthew:
+### Matthew:
 
-Mushfiqus:
+### Mushfiqus:
 
-Patrick:
+### Patrick:
 
-Michael:
+### Michael:
 
-Eli:
+### Eli:
 
 # Group Thoughts: 
 
-Matthew:
+### Matthew:
 
-Mushfiqus:
+### Mushfiqus:
 
-Patrick:
+### Patrick:
 
-Michael:
+### Michael:
 
-Eli:
+### Eli:
