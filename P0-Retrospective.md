@@ -1,3 +1,5 @@
+# Individual Thoughts:
+
 Matthew:
 
 Mushfiqus:
@@ -8,5 +10,14 @@ Michael:
 
 Eli:
 
-Group Thoughts: 
+# Group Thoughts: 
 
+Matthew:
+
+Mushfiqus:
+
+Patrick:
+
+Michael:
+
+Eli:
