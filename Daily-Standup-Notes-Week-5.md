@@ -3,7 +3,7 @@ Y: Yesterday
 T: Today
 B: Blockers
 A: Announcements
-MM/DD/YYYY
+02/14/2022
 **Mushfiq**
 Y: Studied for QC and exams. Trailhead and project 1
 T: Exams and trailhead/ Also studying for exam and ADM certification
