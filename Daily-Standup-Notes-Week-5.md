@@ -1,4 +1,4 @@
-<h1>**Note Format**:</h1>
+<h1>Note Format:</h1>
 Y: Yesterday
 T: Today
 B: Blockers
