@@ -8,3 +8,5 @@ Michael:
 
 Eli:
 
+Group Thoughts: 
+
