@@ -21,14 +21,14 @@ My presentation was lackluster. I’m proud of how I carried myself. Very few he
 
 # Group Thoughts: 
 
-Group Goods:
-Team brainstorming ideas
-Constructive criticism
-Single page application looked great
-Group communication 
+### Group Goods:
+* Team brainstorming ideas
+* Constructive criticism
+* Single page application looked great
+* Group communication 
 
-Group Bad:
-Presentations could have used some work
-Could use more peer review
-Practice presentations with each other
+### Group Bad:
+* Presentations could have used some work
+* Could use more peer review
+* Practice presentations with each other
 
