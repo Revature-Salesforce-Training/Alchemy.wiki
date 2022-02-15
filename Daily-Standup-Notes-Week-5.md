@@ -54,7 +54,7 @@
 ### Eli
 - Y: P1, ADM and QC
 - T: Trailheads, P1 work
-- B: None
+- B: Still needs to get paid
 - A: None
 ### Patrick (Team Lead)
 - Y: QC study and project 1 planning
