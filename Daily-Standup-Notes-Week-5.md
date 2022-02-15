@@ -28,7 +28,7 @@
 ### Patrick (Team Lead)
 - Y: QC and exam study, Project 1 planning
 - T: Study for ADM certification
-- B: None
+- B: Had to leave for a Doctor's appointment
 - A: None
 ### Current Velocity
 - Completed Story Points: 54
