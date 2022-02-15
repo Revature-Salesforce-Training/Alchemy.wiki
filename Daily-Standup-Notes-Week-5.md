@@ -37,23 +37,23 @@
 
 # 2/15/2022
 ### Mushfiq
-- Y: Studied for QC and exams. Trailhead and project 1
-- T: Exams and trailhead/ Also studying for exam and ADM certification
+- Y: Studied for QC and Project 1 meeting
+- T: Project 1 work, study for ADM exams 
 - B: None
 - A: None
 ### Matthew
-- Y: Taking practice exams. Studying for testing and project planning.
-- T: Getting testing done and QC study
+- Y: QC study and trailheads
+- T: P1 work (branding) and ADM exam
 - B: None
 - A: None
 ### Michael
-- Y: ADM certification studying, practice exams, QC study, Project 1
-- T: QC study
+- Y: ADM certification and trailheads, QC study
+- T: Project 1 
 - B: None
 - A: None
 ### Eli
-- Y: ADM certification, exams, QC, Project 1
-- T: same as above
+- Y: P1, ADM and QC
+- T: Trailheads, P1 work
 - B: None
 - A: None
 ### Patrick (Team Lead)
