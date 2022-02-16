@@ -122,7 +122,7 @@
 - B: None
 - A: None
 ### Current Velocity
-- Completed Story Points: 48
+- Completed Story Points: 52
 - In Progress Story Points: 12
 
 # 2/4/2022
@@ -152,5 +152,5 @@
 - B: None
 - A: None
 ### Current Velocity
-- Completed Story Points: 50
+- Completed Story Points: 56
 - In Progress Story Points: 12
