@@ -31,8 +31,8 @@
 - B: Had to leave for a Doctor's appointment
 - A: None
 ### Current Velocity
-- Completed Story Points: 54
-- In Progress Story Points: 12
+- Completed Story Points: 
+- In Progress Story Points: 
 
 
 # 2/15/2022
