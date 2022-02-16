@@ -64,3 +64,34 @@
 ### Current Velocity
 - Completed Story Points: 
 - In Progress Story Points: 
+
+# 2/16/2022
+### Mushfiq
+- Y: Studying how to make scratch org, ADM studying, Apex coding
+- T: ADM studying, go over lectures
+- B: None
+- A: None
+### Matthew
+- Y: ADM studying and trailheads
+- T: ADM studying, trailheads
+- B: None
+- A: None
+### Michael
+- Y: Scratch org notes, ADM practice
+- T: ADM practice
+- B: None
+- A: None
+### Eli
+- Y: Scratch org made, trailheads
+- T: ADM and trailheads
+- B: None
+- A: None
+### Patrick (Team Lead)
+- Y: ADM studying and trailheads
+- T: ADM studying
+- B: None
+- A: None
+### Current Velocity
+- Completed Story Points: 
+- In Progress Story Points: 
+
