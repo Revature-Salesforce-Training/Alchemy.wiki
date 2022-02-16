@@ -31,8 +31,8 @@
 - B: Had to leave for a Doctor's appointment
 - A: None
 ### Current Velocity
-- Completed Story Points: 
-- In Progress Story Points: 
+- Completed Story Points: 25
+- In Progress Story Points: 11
 
 
 # 2/15/2022
@@ -62,8 +62,8 @@
 - B: None
 - A: None
 ### Current Velocity
-- Completed Story Points: 
-- In Progress Story Points: 
+- Completed Story Points: 30
+- In Progress Story Points: 11
 
 # 2/16/2022
 ### Mushfiq
