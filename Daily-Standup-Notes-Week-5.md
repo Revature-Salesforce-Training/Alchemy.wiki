@@ -107,18 +107,18 @@
 - B: Out for the weekend
 - A: None
 ### Michael
-- Y: 
-- T: 
+- Y: Study for ADM, P1 work
+- T: Test on Friday morning
 - B: None
 - A: None
 ### Eli
-- Y: 
-- T: 
+- Y: ADM, trailhead, P1
+- T: Trailheads
 - B: None
 - A: None
 ### Patrick (Team Lead)
-- Y: 
-- T: 
+- Y: ADM studying, trailheads
+- T: ADM studying
 - B: None
 - A: None
 ### Current Velocity
