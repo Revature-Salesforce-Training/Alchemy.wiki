@@ -97,14 +97,14 @@
 
 # 2/17/2022
 ### Mushfiq
-- Y: 
-- T: 
+- Y: ADM certification, how to extend features with Apex, how to connect org to VS code, how to make scratch org
+- T: ADM study
 - B: None
 - A: None
 ### Matthew
-- Y: 
-- T: 
-- B: None
+- Y: Design feature for P1, create package for P1, study for ADM
+- T: ADM test
+- B: Out for the weekend
 - A: None
 ### Michael
 - Y: 
