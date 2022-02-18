@@ -127,28 +127,28 @@
 
 # 2/18/2022
 ### Mushfiq
-- Y: 
-- T: 
+- Y: Notes for new content, ADM studying, trailheads
+- T: same as the above and project 1 work
 - B: None
 - A: None
 ### Matthew
-- Y: 
-- T: 
-- B: 
+- Y: feature for project 1, ADM studying
+- T: ADM studying and P1
+- B: Exam rescheduled because of OS, rescheduled to 5am tomorrow
 - A: None
 ### Michael
-- Y: 
-- T: 
+- Y: Passed ADM exam and P1 work
+- T: Need to finish user story, read the notes, and P1 work
 - B: None
 - A: None
 ### Eli
-- Y: 
-- T: 
+- Y: ADM studying
+- T: Connect components to digital experience site
 - B: None
 - A: None
 ### Patrick (Team Lead)
-- Y: 
-- T: 
+- Y: Practice exams, reread the notes for week 5
+- T: Practice exams for ADM
 - B: None
 - A: None
 ### Current Velocity
