@@ -21,8 +21,8 @@
 - B: None
 - A: None
 ### Eli
-- Y: 
-- T: 
+- Y: ADM exam, P1 work 
+- T: P1 work
 - B: Out for a Doctor's appointment
 - A: None
 ### Patrick (Team Lead)
