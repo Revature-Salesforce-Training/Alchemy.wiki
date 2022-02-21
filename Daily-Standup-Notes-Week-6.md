@@ -16,8 +16,8 @@
 - B: None
 - A: None
 ### Michael
-- Y: 
-- T: 
+- Y: Reviewing notes and P1 
+- T: P1 work
 - B: None
 - A: None
 ### Eli
