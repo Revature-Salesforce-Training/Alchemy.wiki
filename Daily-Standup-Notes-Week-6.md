@@ -6,13 +6,13 @@
 
 # 2/21/2022
 ### Mushfiq
-- Y: 
-- T: 
+- Y: ADM exam, project work
+- T: Content for today, project work
 - B: None
 - A: None
 ### Matthew
-- Y: 
-- T: 
+- Y: ADM exam
+- T: Project work (packages, connect visual studio), content
 - B: None
 - A: None
 ### Michael
@@ -23,12 +23,12 @@
 ### Eli
 - Y: 
 - T: 
-- B: None
+- B: Out for a Doctor's appointment
 - A: None
 ### Patrick (Team Lead)
-- Y: 
-- T: 
-- B: 
+- Y: ADM exam
+- T: Project work
+- B: None
 - A: None
 ### Current Velocity
 - Completed Story Points: 25
