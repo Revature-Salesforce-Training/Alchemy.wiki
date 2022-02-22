@@ -34,30 +34,30 @@
 - Completed Story Points: 25
 - In Progress Story Points: 11
 
-# 2/21/2022
+# 2/22/2022
 ### Mushfiq
-- Y: 
-- T: 
+- Y: QC study, P1
+- T: P1
 - B: None
 - A: None
 ### Matthew
-- Y: 
-- T: 
+- Y: P1 components, scratch orgs, packages, QC
+- T: P1 work
 - B: None
 - A: None
 ### Michael
-- Y: 
-- T: 
+- Y: QC study, P1 work
+- T: P1 (Visualforce)
 - B: None
 - A: None
 ### Eli
-- Y: 
-- T: 
+- Y: P1 work
+- T: P1 trigger and component. Styling and package for P1
 - B: None
 - A: None
 ### Patrick (Team Lead)
-- Y: 
-- T: 
+- Y: QC study and P1
+- T: P1 (download B2B commerce)
 - B: None
 - A: None
 ### Current Velocity
