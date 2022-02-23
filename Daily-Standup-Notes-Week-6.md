@@ -71,13 +71,13 @@
 - B: None
 - A: None
 ### Matthew
-- Y: 
-- T: 
+- Y: QC study and P1 work 
+- T: LWC components, Apex classes and triggers
 - B: None
 - A: None
 ### Michael
-- Y: 
-- T: 
+- Y: Trailhead for Apex triggers, P1, research CSS
+- T: P1 work
 - B: None
 - A: None
 ### Eli
@@ -86,8 +86,8 @@
 - B: None
 - A: None
 ### Patrick (Team Lead)
-- Y: 
-- T: 
+- Y: P1 B2B commerce website
+- T: Apex triggers and classes
 - B: None
 - A: None
 ### Current Velocity
