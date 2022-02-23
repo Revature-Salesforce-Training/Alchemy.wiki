@@ -92,4 +92,4 @@
 - A: None
 ### Current Velocity
 - Completed Story Points: 34
-- In Progress Story Points: 9
+- In Progress Story Points: 13
