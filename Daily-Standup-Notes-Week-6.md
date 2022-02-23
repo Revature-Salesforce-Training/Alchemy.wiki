@@ -81,8 +81,8 @@
 - B: None
 - A: None
 ### Eli
-- Y: 
-- T: 
+- Y: Apex class and trigger, LWC
+- T: Need to apply CSS, make tests to use packages
 - B: None
 - A: None
 ### Patrick (Team Lead)
