@@ -63,3 +63,33 @@
 ### Current Velocity
 - Completed Story Points: 34
 - In Progress Story Points: 9
+
+# 2/23/2022
+### Mushfiq
+- Y: 
+- T: 
+- B: None
+- A: None
+### Matthew
+- Y: 
+- T: 
+- B: None
+- A: None
+### Michael
+- Y: 
+- T: 
+- B: None
+- A: None
+### Eli
+- Y: 
+- T: 
+- B: None
+- A: None
+### Patrick (Team Lead)
+- Y: 
+- T: 
+- B: None
+- A: None
+### Current Velocity
+- Completed Story Points: 34
+- In Progress Story Points: 9
