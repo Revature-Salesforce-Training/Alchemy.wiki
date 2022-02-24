@@ -93,3 +93,33 @@
 ### Current Velocity
 - Completed Story Points: 37
 - In Progress Story Points: 13
+
+# 2/24/2022
+### Mushfiq
+- Y: P1 work
+- T: deployment issues P1, need to write trigger, presentation
+- B: None
+- A: None
+### Matthew
+- Y: P1 work (component)
+- T: workflow, presentation, and trigger
+- B: None
+- A: None
+### Michael
+- Y: Trigger, class, escalation rules
+- T: Practice run for presentation
+- B: None
+- A: None
+### Eli
+- Y: finish component and tests
+- T: web to case, add styling
+- B: None
+- A: None
+### Patrick (Team Lead)
+- Y: P1 component 
+- T: Apex trigger, Sales and Service cloud implementations (products and price books)
+- B: None
+- A: None
+### Current Velocity
+- Completed Story Points: 
+- In Progress Story Points: 
