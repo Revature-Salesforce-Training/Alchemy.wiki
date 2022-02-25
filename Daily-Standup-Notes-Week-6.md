@@ -126,28 +126,28 @@
 
 # 2/25/2022
 ### Mushfiq
-- Y: 
-- T: 
+- Y: P1 last night
+- T: Content and ADM study
 - B: None
 - A: None
 ### Matthew
-- Y: 
-- T: 
+- Y: P1 and SPA
+- T: Presentation, Study for QC and Admin exam
 - B: None
 - A: None
 ### Michael
-- Y:  
-- T: 
+- Y:  P1 
+- T: Study lecture notes, watch recordings
 - B: None
 - A: None
 ### Eli
-- Y: 
-- T: 
+- Y: P1 work, help with team 
+- T: QC study
 - B: None
 - A: None
 ### Patrick (Team Lead)
-- Y: 
-- T: 
+- Y: P1 apex class and trigger, editing powerpoint
+- T: QC study and ADM
 - B: None
 - A: None
 ### Current Velocity
