@@ -4,14 +4,14 @@
 - B: Blockers
 - A: Announcements
 
-# 02/28/2022
+# 2/28/2022
 ### Mushfiq
-- Y: study for adm certification and qc, talk about Project 2 presentation/requirements
+- Y: study ADM certification and QC, talk about Project 2 (presentation/requirements)
 - T: same as yesterday
 - B: 
 - A: 
 ### Matthew
-- Y: talk about Project 2 presentation/requirements, prep for ADM certification
+- Y: talk about Project 2 (presentation/requirements), prep for ADM certification
 - T: ADM prep, take practice exams
 - B: 
 - A: 
