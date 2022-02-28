@@ -1,11 +1,18 @@
-Mushfiqus:
+# Individual Thoughts: 
 
-Matthew:
 
-Michael:
+### Mushfiqus:
 
-Patrick:
+### Matthew:
 
-Eli:
+### Michael:
 
-Group:
+### Patrick:
+
+### Eli:
+
+# Group Thoughts: 
+
+## Group Goods: 
+
+## Group Bads: 
