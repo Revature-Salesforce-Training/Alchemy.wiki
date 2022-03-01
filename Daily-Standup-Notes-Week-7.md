@@ -7,7 +7,7 @@
 # 2/28/2022
 ### Mushfiq
 - Y: study ADM certification and QC, talk about Project 2 (presentation/requirements)
-- T: same as yesterday
+- T: focus on content, p2 work, adm study
 - B: 
 - A: 
 ### Matthew
@@ -28,5 +28,37 @@
 ### Patrick
 - Y: take ADM practice exams, study
 - T: Study for ADM, QC, take practice exams
+- B: 
+- A: 
+# Note Format:
+- Y: Yesterday
+- T: Today
+- B: Blockers
+- A: Announcements
+
+# 3/01/2022
+### Mushfiq
+- Y: study ADM certification and QC, talk about Project 2 (presentation/requirements)
+- T: study for ADM, discuss about P2 feature/requirements
+- B: 
+- A: 
+### Matthew
+- Y: QC, ADM prep, take practice exams
+- T: Work on P2, ADM prep
+- B: 
+- A: 
+### Michael
+- Y: Study for QC, trailhead last week's topics
+- T: Trailhead last week's topics, PD2 setup
+- B: 
+- A: 
+### Eli
+- Y: Study for QC/ADM cert.
+- T: ADM practice, setup P2 environment
+- B: 
+- A: 
+### Patrick
+- Y: Study for ADM, QC, take practice exams
+- T: think about p2 features, adm practice
 - B: 
 - A: 
