@@ -43,8 +43,8 @@
 - B: 
 - A: 
 ### Matthew
-- Y: QC, ADM prep, take practice exams
-- T: Work on P2, ADM prep
+- Y: QC, ADM prep, take practice exams, work on P2 (scaffolding)
+- T: Pushing changed to main branch, ADM prep
 - B: 
 - A: 
 ### Michael
