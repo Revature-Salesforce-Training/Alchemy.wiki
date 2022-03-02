@@ -80,11 +80,11 @@
 - A: 
 ### Eli
 - Y: ADM practice, setup P2 environment, work on catalog feature
-- T: work on p2 
+- T: work on p2, study for ADM 
 - B: 
 - A: 
 ### Patrick
 - Y: Study for ADM, QC, take practice exams
-- T: Look over LN content and take ADM practice tests
+- T: Look over LN content and P2 features, take ADM practice tests,
 - B: 
 - A:
