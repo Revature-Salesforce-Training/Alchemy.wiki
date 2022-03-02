@@ -43,6 +43,32 @@
 - B: 
 - A: 
 ### Matthew
+- Y: Pushing changed to main branch, ADM prep, look over aura components
+- T: work on p2
+- B: 
+- A: 
+### Michael
+- Y: Trailhead aura, P2 setup
+- T: aura tutorials, start twitter feature
+- B: 
+- A: 
+### Eli
+- Y: ADM practice, setup P2 environment, work on p2 brainstorming and catalog
+- T: work on p2, study for ADM
+- B: 
+- A: 
+### Patrick
+- Y: think about p2 features, adm practice exams
+- T: look over aura content and p2
+- B: 
+- A:
+# 3/02/2022
+### Mushfiq
+- Y: study for ADM, discuss about P2 feature/requirements, start p2 chat-bot
+- T: aura tutorials, study LN content, p2
+- B: 
+- A: 
+### Matthew
 - Y: QC, ADM prep, take practice exams, work on P2 (scaffolding)
 - T: Pushing changed to main branch, ADM prep
 - B: 
@@ -61,4 +87,4 @@
 - Y: Study for ADM, QC, take practice exams
 - T: think about p2 features, adm practice
 - B: 
-- A: 
+- A:
