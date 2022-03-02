@@ -69,22 +69,22 @@
 - B: 
 - A: 
 ### Matthew
-- Y: QC, ADM prep, take practice exams, work on P2 (scaffolding)
-- T: Pushing changed to main branch, ADM prep
+- Y: Pushing changed to main branch, ADM prep
+- T: Aura tutorials, P2 aura container for LMS
 - B: 
 - A: 
 ### Michael
-- Y: Study for QC, trailhead last week's topics
-- T: Trailhead last week's topics, PD2 setup
+- Y: Trailhead last week's topics, P2 setup
+- T: Aura tutorials, start social media feature
 - B: 
 - A: 
 ### Eli
-- Y: Study for QC/ADM cert.
-- T: ADM practice, setup P2 environment
+- Y: ADM practice, setup P2 environment, work on catalog feature
+- T: work on p2 
 - B: 
 - A: 
 ### Patrick
 - Y: Study for ADM, QC, take practice exams
-- T: think about p2 features, adm practice
+- T: Look over LN content and take ADM practice tests
 - B: 
 - A:
