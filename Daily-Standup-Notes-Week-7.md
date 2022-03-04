@@ -88,3 +88,29 @@
 - T: Look over LN content and P2 features, take ADM practice tests,
 - B: 
 - A:
+# 3/03/2022
+### Mushfiq
+- Y: study LN content/ADM, discuss about P2 feature, brainstorm watch names
+- T: finish webToLead feature, adm study
+- B: 
+- A: 
+### Matthew
+- Y: P2 LMS, wireframe, portfolio 
+- T: work on p2, portfolio
+- B: 
+- A: 
+### Michael
+- Y: Trailhead aura and p2 lwc twitter-feed
+- T: finish lwc twitter feature, portfolio
+- B: 
+- A: 
+### Eli
+- Y: work on p2 catalog and study for ADM 
+- T: refining and organize p2, portfolio
+- B: 
+- A: 
+### Patrick
+- Y: Look over LN content/ADM Study and P2 features/brainstorm watch names
+- T: work on p2 feature, portfolio
+- B: 
+- A:
