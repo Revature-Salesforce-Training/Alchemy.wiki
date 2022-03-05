@@ -114,6 +114,32 @@
 - T: work on p2 feature, portfolio
 - B: 
 - A:
+# 3/04/2022
+### Mushfiq
+- Y: finish web-to-lead p2, adm study
+- T: atudy for adm, submit portfolio
+- B: 
+- A: 
+### Matthew
+- Y: work on p2 features, adm prep
+- T: work on p2 features cart, adm prep
+- B: 
+- A: 
+### Michael
+- Y: finish lwc feature, portfolio
+- T: start heroTag, submit portfolio
+- B: 
+- A: 
+### Eli
+- Y: work on p2 feature integrations, adm study
+- T: study for adm, more p2
+- B: 
+- A: 
+### Patrick
+- Y: work on p2 feature, portfolio
+- T: study aura, portfolio, adm practice tests
+- B: 
+- A:
 # 3/05/2022
 ### Mushfiq
 - Y: aura tutorials, adm study, portfolio
