@@ -30,12 +30,6 @@
 - T: Study for ADM, QC, take practice exams
 - B: 
 - A: 
-# Note Format:
-- Y: Yesterday
-- T: Today
-- B: Blockers
-- A: Announcements
-
 # 3/01/2022
 ### Mushfiq
 - Y: study ADM certification and QC, talk about Project 2 (presentation/requirements)
