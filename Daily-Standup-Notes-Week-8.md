@@ -27,6 +27,6 @@
 - A: 
 ### Patrick
 - Y: ADM test, work on project 2 features
-- T: Apex classes, triggers, and testing
+- T: Apex classes, triggers, and testing, study for QC
 - B: 
 - A: 
