@@ -32,7 +32,7 @@
 - A: 
 # 3/08/2022
 ### Mushfiq
-- Y: Finished apex classes and triggers, study for qc
+- Y: Finish apex classes and trigger,qc study
 - T: p2 styling and presentation
 - B: 
 - A: 
@@ -52,7 +52,7 @@
 - B: 
 - A: 
 ### Patrick
-- Y: ADM test, work on project 2 features
-- T: Apex classes, triggers, and testing, study for QC
+- Y: Finished apex classes and triggers, study for qc
+- T: p2 styling and presentation
 - B: 
 - A: 
