@@ -30,3 +30,29 @@
 - T: Apex classes, triggers, and testing, study for QC
 - B: 
 - A: 
+# 3/08/2022
+### Mushfiq
+- Y: Finished apex classes and triggers, study for qc
+- T: p2 styling and presentation
+- B: 
+- A: 
+### Matthew
+- Y: worked on final p2 component and styling details
+- T: same as yesterday, presentation demo, take pd1 practice tests
+- B: 
+- A: 
+### Michael
+- Y: Study Aura component bundles, work with group on p2
+- T: P2 homepage styling, apex trigger, practice for presentation
+- B: 
+- A:
+### Eli
+- Y: Apex tests and triggers, peer review
+- T: bring together p2 components, styling, presentation demp
+- B: 
+- A: 
+### Patrick
+- Y: ADM test, work on project 2 features
+- T: Apex classes, triggers, and testing, study for QC
+- B: 
+- A: 
