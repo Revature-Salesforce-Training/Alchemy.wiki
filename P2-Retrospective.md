@@ -17,6 +17,8 @@ Our group worked extremely hard on our project. Everyone gave 100% if not 110% e
 
 # Group Thoughts:
 
-### Group Goods: One important notice, absolutely none of us used templates in our code or project at all. We had better time management than our last project, and practiced the presentation before the day of the actual presentation. We also all worked together on our code and tests. Nobody did anything alone, and when help was asked for, help was given. This is part of why 100% test coverage was also so easy for us. 
+### Group Goods: 
+One important notice, absolutely none of us used templates in our code or project at all. We had better time management than our last project, and practiced the presentation before the day of the actual presentation. We also all worked together on our code and tests. Nobody did anything alone, and when help was asked for, help was given. This is part of why 100% test coverage was also so easy for us. 
 
-### Group Bads: Work/life balance was affected negatively by the amount of hours put in. We also had to hardcode a few too many things unfortunately, but this is because of CSP rules and violations. (We also broke one of the CSP rules which is script loading of src tags on images. This is not a violation, but since there is no <head> tag to put <meta> tags in, we could not set our site to use lax CSP rules, so our final site does not look correct without turning CSP off.) So although our site looks great, it does not follow CSP best practices.
+### Group Bads: 
+Work/life balance was affected negatively by the amount of hours put in. We also had to hardcode a few too many things unfortunately, but this is because of CSP rules and violations. (We also broke one of the CSP rules which is script loading of src tags on images. This is not a violation, but since there is no <head> tag to put <meta> tags in, we could not set our site to use lax CSP rules, so our final site does not look correct without turning CSP off.) So although our site looks great, it does not follow CSP best practices.
