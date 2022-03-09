@@ -56,29 +56,29 @@
 - T: p2 styling and presentation
 - B: 
 - A: 
-# 3/08/2022
+# 3/09/2022
 ### Mushfiq
 - Y: p2 styling and presentation
-- T: 
+- T: p2 presentation, practice pd1 test, study for comprehensive qc
 - B: 
 - A: 
 ### Matthew
 - Y: finish p2 components/styling, presentation demo, take pd1 practice tests
-- T: 
+- T: p2 presentation, pd1 practice tests, practice whiteboarding questions
 - B: 
 - A: 
 ### Michael
 - Y: P2 homepage styling, apex trigger, practice for presentation
-- T: 
+- T: p2 presentation, pd1 practice exam
 - B: 
 - A:
 ### Eli
-- Y: Apex tests and triggers, peer review
-- T: bring together p2 components, styling, presentation demp
+- Y: bring together p2 components, styling, presentation demo
+- T: p2 presentation, comprehensive study
 - B: 
 - A: 
 ### Patrick
 - Y: p2 styling and presentation
-- T: 
+- T: p2 presentation, study
 - B: 
 - A: 
