@@ -56,3 +56,29 @@
 - T: p2 styling and presentation
 - B: 
 - A: 
+# 3/08/2022
+### Mushfiq
+- Y: p2 styling and presentation
+- T: 
+- B: 
+- A: 
+### Matthew
+- Y: finish p2 components/styling, presentation demo, take pd1 practice tests
+- T: 
+- B: 
+- A: 
+### Michael
+- Y: P2 homepage styling, apex trigger, practice for presentation
+- T: 
+- B: 
+- A:
+### Eli
+- Y: Apex tests and triggers, peer review
+- T: bring together p2 components, styling, presentation demp
+- B: 
+- A: 
+### Patrick
+- Y: p2 styling and presentation
+- T: 
+- B: 
+- A: 
