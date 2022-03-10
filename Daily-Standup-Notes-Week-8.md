@@ -82,3 +82,29 @@
 - T: p2 presentation, study
 - B: 
 - A: 
+# 3/10/2022
+### Mushfiq
+- Y: p2 presentation, practice pd1 test, study for comprehensive qc, visualforce hack-a-thon
+- T: work with visualforce, study for pd1
+- B: 
+- A: 
+### Matthew
+- Y: p2 presentation, pd1 practice tests, practice whiteboarding questions, visualforce trailhead and hack-a-thon
+- T: work with visualforce, study for pd1
+- B: 
+- A: 
+### Michael
+- Y: p2 presentation, pd1 practice exam, visualforce trailhead/hack-a-thon
+- T: pd1 study and work with visualforce
+- B: 
+- A:
+### Eli
+- Y: p2 presentation, comprehensive qc study, visualforce hack-a-thon
+- T: pd1 study and continue working with visualforce
+- B: 
+- A: 
+### Patrick
+- Y: p2 presentation, study, visualforce hack-a-thon and trailhead
+- T: pd1 study and keep working with visualforce
+- B: 
+- A: 
