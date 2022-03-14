@@ -108,3 +108,29 @@
 - T: pd1 study and keep working with visualforce
 - B: 
 - A: 
+# 3/11/2022
+### Mushfiq
+- Y: work with visualforce, study for pd1
+- T: study for quizzes, pd1, qc
+- B: 
+- A: 
+### Matthew
+- Y: work with visualforce, study for pd1
+- T: study for pd1, cumulative tests
+- B: 
+- A: 
+### Michael
+- Y: pd1 study and work with visualforce
+- T: study for quiz, pd1 practive exams
+- B: 
+- A:
+### Eli
+- Y: pd1 study and continue working with visualforce
+- T: study for pd1, look over content for tests
+- B: 
+- A: 
+### Patrick
+- Y: pd1 study and keep working with visualforce
+- T: trailhead, study everything for cumulative tests
+- B: 
+- A: 
